@@ -1,1 +1,5 @@
 # odin-recipes
+
+Basic tools of html & git/github learned so far to create a Recipes website
+
+
