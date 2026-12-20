@@ -8,3 +8,5 @@ Give Title to website
 Creating directories for file organisation
 
 Adding Links for navigation
+
+Adding images, unordered & ordered list
